@@ -13,7 +13,7 @@
 | # | Proyecto | Qué incluye | Estado |
 |---|---|---|---|
 | 01 | [**SauceDemo**](01-saucedemo) | Testing manual completo: 20 casos ejecutados, smoke testing, 4 bugs reportados, quality report y automatización de los 10 casos de prioridad alta con Selenium + Python (10 de 10 aprobados) | Terminado |
-| 02 | [**Automation Exercise**](02-automationexercise) | Test plan, 20 casos con trazabilidad (RTM), smoke suite y dashboard de métricas | En progreso: ejecución pendiente |
+| 02 | [**Automation Exercise**](En proceso) | Test plan, 20 casos con trazabilidad (RTM), smoke suite y dashboard de métricas | En progreso: ejecución pendiente |
 
 ## `02` Cómo trabajo un proyecto de QA
 1. **Exploración** del sitio y mapa mental de los módulos.
