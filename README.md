@@ -1,8 +1,8 @@
 ![QA Testing Portfolio: SauceDemo y Automation Exercise](assets/portada.svg)
 
-[![QA](https://img.shields.io/badge/QA-testing_manual-0B6B73?style=flat-square)](#)
-[![Selenium](https://img.shields.io/badge/Selenium-Python-0B6B73?style=flat-square&logo=selenium&logoColor=white)](01-saucedemo/automation/selenium-python)
-[![Portfolio](https://img.shields.io/badge/ver_en_el_portfolio-DDEFEC?style=flat-square)](https://soto-noelia.github.io)
+[![QA](https://img.shields.io/badge/QA-testing_manual-2F5249?style=flat-square)](#)
+[![Selenium](https://img.shields.io/badge/Selenium-Python-2F5249?style=flat-square&logo=selenium&logoColor=white)](01-saucedemo/automation/selenium-python)
+[![Portfolio](https://img.shields.io/badge/ver_en_el_portfolio-E8B4B0?style=flat-square)](https://soto-noelia.github.io)
 
 **Proyectos de QA sobre dos sitios de e-commerce de práctica: planificación, diseño de casos, ejecución, reporte de bugs y automatización de los casos críticos.**
 
