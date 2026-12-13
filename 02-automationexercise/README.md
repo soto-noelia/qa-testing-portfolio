@@ -1,7 +1,7 @@
 # `02` Automation Exercise — Testing manual
 
-[![Sitio](https://img.shields.io/badge/sitio-automationexercise.com-0B6B73?style=flat-square)](https://www.automationexercise.com)
-[![Estado](https://img.shields.io/badge/estado-en_progreso-13212B?style=flat-square)](#)
+[![Sitio](https://img.shields.io/badge/sitio-automationexercise.com-2F5249?style=flat-square)](https://www.automationexercise.com)
+[![Estado](https://img.shields.io/badge/estado-en_progreso-1E2A27?style=flat-square)](#)
 
 **Segundo proyecto de QA: suma un test plan formal y trazabilidad completa entre requerimientos, escenarios y casos de prueba.**
 
