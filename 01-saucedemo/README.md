@@ -1,7 +1,7 @@
 # `01` SauceDemo — Testing manual + automatización
 
-[![Sitio](https://img.shields.io/badge/sitio-saucedemo.com-0B6B73?style=flat-square)](https://www.saucedemo.com)
-[![Estado](https://img.shields.io/badge/estado-terminado-13212B?style=flat-square)](#)
+[![Sitio](https://img.shields.io/badge/sitio-saucedemo.com-2F5249?style=flat-square)](https://www.saucedemo.com)
+[![Estado](https://img.shields.io/badge/estado-terminado-1E2A27?style=flat-square)](#)
 
 **Pruebas sobre el flujo crítico de un e-commerce (login, catálogo, carrito y checkout), con reporte de defectos y automatización de los casos de prioridad alta.**
 
